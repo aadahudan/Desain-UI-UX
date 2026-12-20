@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum 1 - Dasar-Dasar HTML</title>
+</head>
+<body>
+    <header>
+        <h1>Praktikum 1: Dasar-Dasar HTML</h1>
+        <p>Mata Kuliah Desain UI/UX dan Pemrograman Web</p>
+        <nav aria-label="Navigasi utama">
+            <ul>
+                <li><a href="#tentang">Tentang HTML</a></li>
+                <li><a href="#multimedia">Multimedia</a></li>
+                <li><a href="#pendidikan">Riwayat Pendidikan</a></li>
+                <li><a href="#formulir">Formulir Biodata</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="tentang">
+            <h2>Tentang HTML</h2>
+            <p>
+                <strong>HTML</strong> adalah bahasa markup untuk menyusun konten halaman web.
+                Dokumen ini dibuat menggunakan elemen HTML tanpa CSS.
+            </p>
+            <h3>Contoh daftar materi</h3>
+            <ol>
+                <li>Struktur dasar HTML</li>
+                <li>Tag dan atribut</li>
+                <li>List, tabel, dan formulir</li>
+            </ol>
+            <h3>Perlengkapan praktikum</h3>
+            <ul>
+                <li>Komputer atau laptop</li>
+                <li>Visual Studio Code</li>
+                <li>Browser web</li>
+            </ul>
+        </section>
+
+        <section id="multimedia">
+            <h2>Menampilkan Gambar</h2>
+            <figure>
+                <img src="../assets/img/gambar.png" alt="Gambar untuk latihan HTML" width="300">
+                <figcaption>Contoh elemen gambar menggunakan tag img.</figcaption>
+            </figure>
+        </section>
+
+        <section id="pendidikan">
+            <h2>Riwayat Pendidikan</h2>
+            <p>Lengkapi nama sekolah dan tahun sesuai riwayat pendidikan masing-masing.</p>
+            <table border="1">
+                <caption>Riwayat pendidikan dari SD sampai perguruan tinggi</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">No.</th>
+                        <th scope="col">Jenjang</th>
+                        <th scope="col">Nama Sekolah / Perguruan Tinggi</th>
+                        <th scope="col">Tahun Masuk</th>
+                        <th scope="col">Tahun Lulus</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>SD</td>
+                        <td>Isi nama SD</td>
+                        <td>Isi tahun</td>
+                        <td>Isi tahun</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>SMP</td>
+                        <td>Isi nama SMP</td>
+                        <td>Isi tahun</td>
+                        <td>Isi tahun</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>SMA / SMK</td>
+                        <td>Isi nama SMA / SMK</td>
+                        <td>Isi tahun</td>
+                        <td>Isi tahun</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Perguruan Tinggi</td>
+                        <td>STT Terpadu Nurul Fikri - Program Studi TI</td>
+                        <td>Isi tahun</td>
+                        <td>Masih kuliah</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="formulir">
+            <h2>Formulir Biodata</h2>
+            <form action="#" method="get">
+                <p>
+                    <label for="nama">Nama lengkap:</label>
+                    <input type="text" id="nama" name="nama" required>
+                </p>
+                <p>
+                    <label for="nim">NIM:</label>
+                    <input type="text" id="nim" name="nim" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </p>
+                <p>
+                    <label for="tanggal-lahir">Tanggal lahir:</label>
+                    <input type="date" id="tanggal-lahir" name="tanggal_lahir">
+                </p>
+                <fieldset>
+                    <legend>Jenis kelamin</legend>
+                    <input type="radio" id="laki-laki" name="jenis_kelamin" value="Laki-laki">
+                    <label for="laki-laki">Laki-laki</label>
+                    <input type="radio" id="perempuan" name="jenis_kelamin" value="Perempuan">
+                    <label for="perempuan">Perempuan</label>
+                </fieldset>
+                <p>
+                    <label for="program-studi">Program studi:</label>
+                    <select id="program-studi" name="program_studi">
+                        <option value="">Pilih program studi</option>
+                        <option value="TI">Teknik Informatika</option>
+                        <option value="SI">Sistem Informasi</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="pesan">Alamat dan keterangan:</label><br>
+                    <textarea id="pesan" name="pesan" rows="5" cols="40"></textarea>
+                </p>
+                <button type="submit">Kirim</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Praktikum 1 - Dasar-Dasar HTML</p>
+    </footer>
+</body>
+</html>
