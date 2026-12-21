@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+.praktikum-menu {
+    width: min(900px, calc(100% - 32px));
+    margin: 40px auto;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+.menu-grid a {
+    display: block;
+    padding: 16px;
+    border: 1px solid #bfc8d0;
+    border-radius: 6px;
+    color: #183a5a;
+    text-decoration: none;
+    background: #f8fbfd;
+}
+
+.menu-grid a:hover {
+    background: #dceaf5;
+}
+
+.box-yellow {
+    background-color: #ffff00;
+}
+
+.box-orange {
+    background-color: #ff5a24;
+}
+
+.box-lightgreen {
+    background-color: #99d9b1;
+}
+
+.box-sky {
+    background-color: #73aee8;
+}
+
+.box-blue {
+    background-color: #1f4a8a;
+}
+
+.box-page,
+.image-box-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: stretch;
+    gap: 18px;
+    padding: 24px;
+}
+
+.box-column {
+    flex: 1;
+    max-width: 300px;
+    min-height: calc(100vh - 48px);
+    border: 1px solid #777;
+}
+
+.bird-box {
+    flex: 1;
+    max-width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 48px);
+}
+
+.bird-box img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.box2-page,
+.box3-page {
+    width: min(760px, calc(100% - 32px));
+    margin: 32px auto;
+}
+
+.box2-header {
+    height: 70px;
+    border: 1px solid #777;
+    background: #90ca6a;
+}
+
+.box2-row {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.box2-small {
+    width: 150px;
+    height: 150px;
+    border: 1px solid #777;
+}
+
+.box2-large {
+    flex: 1;
+    height: 150px;
+    border: 1px solid #777;
+}
+
+.box3-columns {
+    display: flex;
+    height: 390px;
+    gap: 10px;
+}
+
+.box3-left {
+    width: 25%;
+}
+
+.box3-center {
+    width: 45%;
+}
+
+.box3-right {
+    width: 30%;
+}
+
+.box3-footer {
+    height: 62px;
+    margin-top: 10px;
+}
